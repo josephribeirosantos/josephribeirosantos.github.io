@@ -59,10 +59,27 @@ const About = () => {
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">
             Sobre <span className="text-gradient">Mim</span>
           </h2>
-          <p className="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto mb-12">
             Apaixonado por testes de software, atuando na criação e validação da qualidade de
             software com as melhores ferramentas de automação
           </p>
+
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.3, duration: 0.6 }}
+            className="flex justify-center mb-12"
+          >
+            <div className="relative group">
+              <div className="absolute -inset-1 bg-gradient-to-r from-primary-green to-emerald-400 rounded-full blur-lg opacity-75 group-hover:opacity-100 transition duration-300"></div>
+              <img
+                src="/joseph-photo.jpeg"
+                alt="Joseph Santos - QAE Automation Tester Engineer"
+                className="relative w-48 h-48 md:w-56 md:h-56 rounded-full object-cover border-4 border-white dark:border-gray-900 shadow-2xl"
+              />
+            </div>
+          </motion.div>
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-8 mb-16">
